@@ -1,0 +1,120 @@
+
+
+# Font and Text
+font.family         : Arial
+font.size           : 14
+axes.titlesize      : 14
+axes.labelsize      : 12
+xtick.labelsize     : 12
+ytick.labelsize     : 12
+legend.fontsize     : 12
+figure.titlesize    : 20
+
+# Gridlines
+grid.color          : e0e0e0  # Light gray
+grid.linestyle      : -
+grid.linewidth      : 0.8
+axes.grid           : False
+axes.grid.axis      : both
+axes.grid.which     : major
+
+#axes.spines.left:   True  # display axis spines
+#axes.spines.bottom: True
+axes.spines.top:     False
+axes.spines.right:   False
+
+# Colors (replace with your hex codes from the other file)
+#axes.prop_cycle     : cycler('color',[ "#AB008B", "#539027", "#012F7B", "#333333", "#9D790F","#4F2B8E", "#45656E",  "#E995EB", "#BADE86", "#00A0D7", "#899193","#FFC114",  "#A48AD3","#82BDC9"])
+
+
+# Lines and Markers
+lines.color:     C1
+lines.linewidth     : 1
+lines.markersize    : 8
+lines.dashed_pattern: 4, 2
+lines.dashdot_pattern: 3, 2, 1, 2
+lines.dotted_pattern: 1, 2
+lines.markerfacecolor: C2        # the default marker face color
+lines.markeredgecolor: C8       # the default marker edge color
+
+# Legend
+legend.frameon      : True
+legend.fancybox     : True
+legend.loc          : best
+legend.framealpha   : 0.8
+legend.edgecolor    : e0e0e0
+
+# Figure
+figure.figsize      : 10, 7
+figure.dpi          : 100
+figure.facecolor    : white
+figure.edgecolor    : white
+
+# Axes
+axes.facecolor      : white
+axes.edgecolor      : black
+axes.linewidth      : 1.2
+axes.labelweight    : bold
+axes.titleweight    : bold
+axes.xmargin        : 0.05
+axes.ymargin        : 0.05
+
+# Ticks
+xtick.direction     : out
+ytick.direction     : out
+xtick.major.size    : 6
+xtick.minor.size    : 3
+ytick.major.size    : 6
+ytick.minor.size    : 3
+xtick.color         : black
+ytick.color         : black
+
+# Boxplots
+boxplot.boxprops.color: C1
+boxplot.capprops.color:     C1
+boxplot.whiskerprops.color: C1
+boxplot.medianprops.color: C1
+boxplot.meanprops.color: C1
+boxplot.meanprops.marker: o
+boxplot.meanprops.markersize: 8
+errorbar.capsize    : 5  # Default cap size for error bars
+
+
+
+# Scatter
+#scatter.marker: o         # The default marker type for scatter plots.
+scatter.edgecolors: black  # The default edge colors for scatter plots.
+
+
+patch.linewidth:       1.0    # edge width in points.
+patch.facecolor:       C2
+patch.edgecolor:       C1  # By default, Patches and Collections do not draw edges.
+                               # This value is only used if facecolor is "none"
+                               # (an Artist without facecolor and edgecolor would be
+                               # invisible)  or if patch.force_edgecolor is True.
+patch.force_edgecolor: True  # By default, Patches and Collections do not draw edges.
+                               # Set this to True to draw edges with patch.edgedcolor
+                               # as the default edgecolor.
+                               # This is mainly relevant for styles.
+patch.antialiased:     True   # render patches in antialiased (no jaggies)
+
+
+
+# Images
+#image.aspect:          equal        # {equal, auto} or a number
+#image.interpolation:   auto         # see help(imshow) for options
+#image.interpolation_stage: auto     # see help(imshow) for options
+image.cmap:            grey      # A colormap name (plasma, magma, etc.)
+#image.lut:             256          # the size of the colormap lookup table
+#image.origin:          upper        # {lower, upper}
+#image.resample:        True
+#image.composite_image: True  # When True, all the images on a set of axes are
+                              # combined into a single composite image before
+                              # saving a figure as a vector graphics file,
+                              # such as a PDF
+
+# Savefig
+savefig.facecolor   : white
+savefig.edgecolor   : white
+svg.fonttype        : none
+figure.autolayout   : True
