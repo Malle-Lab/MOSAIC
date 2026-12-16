@@ -1,0 +1,19 @@
+[mosaic]
+name = "mosaic"
+version = "0.7.25"
+authors = [
+  { name="EAS", email="eas@inano.au.dk" },
+]
+description = "SVI module"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
